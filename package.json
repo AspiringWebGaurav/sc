@@ -1,0 +1,18 @@
+{
+  "name": "sc",
+  "version": "0.0.5",
+  "private": true,
+  "type": "module",
+  "author": "Gaurav Patil",
+  "license": "MIT",
+  "homepage": "https://gauravpatil.site",
+  "description": "Lightweight zero-SSD-wear Windows screen capture utility",
+  "scripts": {
+    "dev": "node --no-warnings scripts/dev.mjs",
+    "kill:dev": "node --no-warnings scripts/predev.mjs --dev-only",
+    "check": "cargo check",
+    "test": "cargo test",
+    "build:base": "node scripts/build-base.mjs",
+    "upload:base": "node scripts/upload-base.mjs"
+  }
+}

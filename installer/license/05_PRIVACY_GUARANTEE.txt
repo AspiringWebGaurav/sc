@@ -1,0 +1,8 @@
+PRIVACY GUARANTEE — sc
+======================
+
+- Zero telemetry, zero analytics, zero crash reporting beacons.
+- Zero advertisements or third-party trackers.
+- All captures stay strictly on your local Windows device.
+- Update checks contact only the official GPHost release endpoint to verify
+  whether a newer sc binary exists.

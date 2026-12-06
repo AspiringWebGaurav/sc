@@ -1,0 +1,15 @@
+/target
+/node_modules
+dist/
+*.png
+*.log
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.keystore
+*.jks
+*.exe
+*.msi
+

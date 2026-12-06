@@ -1,0 +1,8 @@
+SECURITY & INTEGRITY STANDARD — sc
+==================================
+
+- Every official sc OTA update is AES-256-GCM encrypted and validated in memory
+  before staging (MZ header, PE\0\0 signature, AMD64 0x8664 architecture,
+  and minimum payload verification).
+- Atomic NTFS shadow swap ensures safe in-process updates without partial writes.
+- Do not run modified or third-party repackaged binaries claiming to be sc.

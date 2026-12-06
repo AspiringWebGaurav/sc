@@ -1,0 +1,32 @@
+SC - END USER ACCEPTANCE & LIABILITY AGREEMENT
+================================================
+
+By installing or running sc ("the Software"), created by Gaurav Patil,
+you agree to the following terms:
+
+1. ACCEPTANCE OF RISK & DISCLAIMER OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. GAURAV PATIL IS NOT RESPONSIBLE FOR ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, DATA LOSS,
+   SCREENSHOT CONTENT, OR SYSTEM ISSUES ARISING FROM INSTALLING OR
+   USING THIS SOFTWARE. YOU USE THIS SOFTWARE ENTIRELY AT YOUR OWN RISK.
+
+2. LOCAL-FIRST & ZERO TELEMETRY
+   sc runs 100% locally on your Windows PC. It does not collect
+   telemetry, analytics, or personal data, and never uploads your
+   screenshots anywhere unless you save or share them yourself.
+
+3. SILENT IN-PROCESS UPDATES
+   sc checks GPHost for official signed updates when opened and
+   updates cleanly in-process without popups or interruptions.
+
+4. HARDWARE & ANTI-TAMPERING NOTICE
+   Unauthorized reverse-engineering, binary patching, or tampering
+   is prohibited. See license\04_ANTI_TAMPERING_AND_HARDWARE_BAN_NOTICE.txt
+   for full details.
+
+5. UNINSTALL ANYTIME
+   You may remove sc cleanly at any time via Windows Settings or
+   uninstall.exe in the installation folder.
+
+Copyright (c) 2026 Gaurav Patil - https://gauravpatil.site

@@ -1,0 +1,9 @@
+ANTI-TAMPERING & HARDWARE BAN NOTICE — sc
+===========================================
+
+Unauthorized binary modification, memory injection, DLL hijacking, cracking,
+or reverse-engineering of sc or its update pipeline is strictly prohibited.
+
+Any attempt to tamper with, spoof, or bypass sc's update integrity checks or
+ecosystem services may result in a permanent hardware-level machine ban across
+the Gaurav Patil application ecosystem.

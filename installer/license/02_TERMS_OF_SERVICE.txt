@@ -1,0 +1,9 @@
+TERMS OF SERVICE — sc
+=====================
+
+1. Gaurav Patil provides sc free of charge on an "AS IS" basis.
+2. Gaurav Patil is not responsible for any damages, lost files, or hardware/software
+   issues resulting from the use or inability to use sc.
+3. You are solely responsible for the screenshots you capture, store, or share.
+4. Official releases are distributed only through https://gauravpatil.site and
+   verified GPHost OTA channels.
