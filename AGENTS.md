@@ -23,3 +23,7 @@ Full architecture, lifecycles, and policies are maintained in the [`brain/`](./b
    - Target: Active monitor under mouse cursor (`MonitorFromPoint`).
    - Output: Immediate Windows Clipboard + polite non-focus-stealing auto-dismiss toast (~3s, pauses on hover) with `[ Save ]` button opening native Windows `Save As` dialog.
    - Startup: Auto-start on Windows boot/restart + minimal system tray icon.
+5. **FRESH CLONE & VAULT DECRYPT DIRECTIVE (`sc-vault.enc`):**
+   - On a fresh clone, check whether `.env.local` exists. If missing, **do NOT invent placeholder `.env` values** — immediately tell the user: *"Vault detected (`sc-vault.enc`). Enter your vault password to unlock the workspace."*
+   - Run `node scripts/vault.mjs unpack --pass "<password>"` only with the password the user provides (never guess). If decryption fails, relay the vault defense response (`"Nice try... go get a life."` on Attempt 1/2; `"Nice try, hacker... go get a life."` if Attempt 2/2 scrambles the vault).
+   - Whenever `.env*`, `brain/`, `AGENTS.md`, or `GEMINI.md` change locally, re-pack via `npm run vault:pack`.

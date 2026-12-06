@@ -13,6 +13,9 @@
     "check": "cargo check",
     "test": "cargo test",
     "build:base": "node scripts/build-base.mjs",
-    "upload:base": "node scripts/upload-base.mjs"
+    "upload:base": "node scripts/upload-base.mjs",
+    "vault:pack": "node scripts/vault.mjs pack",
+    "vault:unpack": "node scripts/vault.mjs unpack",
+    "vault:status": "node scripts/vault.mjs status"
   }
 }
